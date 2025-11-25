@@ -1,0 +1,102 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.outer_box {
+    width: 100vw;
+    height: 100vh;
+    /* it make mixeer of color in background -->  background: linear-gradient(to bottom left , rgb(117, 233, 233) ,rgb(172, 85, 238));*/
+    background: linear-gradient(to bottom left, rgb(117, 233, 233), rgb(172, 85, 238));
+
+}
+
+.inner_box {
+    width: 350px;
+   background: linear-gradient(to bottom right , rgba(239, 237, 242, 0.671) , rgba(218, 159, 233, 0.616));
+   
+    /* margin 0 define both top and bottom margin must be 0 and right and left margin is come in center of their parents using auto */
+    margin: 0 auto;
+    /* for align inner container vertically we use position relative and top:50% which describe contianer must be 50% down from its parents*/
+    position: relative;
+   top: 40%;
+   /* it used for transform the height of container from 50% for its current position*/
+   transform: translateY(-50%);
+   /* line 23 24 and 26 used for make the container center align 
+   but if we want to make height of container not fully in center and change the top value*/
+
+    padding: 20px 40px;
+    border-radius: 8px;
+
+    box-shadow: 2px 2px 5px rgb(175, 128, 244);
+    z-index: 2;
+    /* it used for make blur of things backside of container*/
+   backdrop-filter: blur(7px);
+}
+.signup-header h1{
+    font-size: 2.5rem;
+    color: black;
+}
+.signup-header p{
+    font-size: 1.1rem;
+    color: #646363;
+}
+.signup-body{
+    margin: 30px 0;
+}
+.signup-body p label{
+    margin: 9px 0;
+    font-size: 1.3rem;
+    display: block;
+    font-weight: bold;
+    
+}
+.signup-body p input{
+    font-size: 0.9rem;
+    color: #605b5b;
+    padding: 5px 6px;
+  width: 100%;
+  border-radius: 4px;
+  border:1px solid #b1b0b0;
+}
+/*[type="submit"] is used with line 50 text because we want to use all poperty of above line in submit button 
+so insteade of #submit we used this*/
+.signup-body p input[type="submit"]{
+    background-color:rgb(116, 19, 241) ;
+    color: white;
+    font-size: 1.1rem;
+    margin-top:  15px;
+    cursor: pointer;
+    border: none;
+
+}
+.signup-body p input[type="submit"]:hover{
+    background-color: rgb(52, 52, 224);
+}
+.signup-footer p{
+    color: #555;
+    text-align: center;
+}
+.signup-footer p a{
+    color: rgb(10, 68, 244);
+}
+.circle{
+    width: 200px;
+    height: 200px;
+    border-radius: 100px;
+    background: linear-gradient(to left bottom , rgba(144, 55, 222, 0.863) , rgb(240, 237, 237));
+    position: absolute;
+     z-index: 1;
+}
+.c1{
+    top: 100px;
+    left: 40px;
+   
+}
+.c2{
+    bottom: 100px;
+    right: 50px;
+   
+}
